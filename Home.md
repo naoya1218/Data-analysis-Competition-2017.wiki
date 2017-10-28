@@ -1,6 +1,11 @@
-Welcome to the Data-analysis-Competition-2017 wiki!
+# Data-analysis-Competition-2017
 
-データベースの更新
+[[データベース]]
 
-レポート関係
+[[レポート関係]]
+
+[[データ関係の知見]]
+
+[[Python Rなどの知見]]
+
 
