@@ -9,7 +9,7 @@ pre.r { color: #1f1c1b; background-color: #e6e6fa; }
 ```
 
 
-- yaml
+- yaml  
 rmdformatsのtocにて，日本語を用いていると参照ページがずれるが，yamlに下記を追加すると解消される．
 ```
 pandoc_args: [
